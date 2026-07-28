@@ -3,7 +3,7 @@
 //  BabySphereIOS
 //
 //  Created by Krishna Sharma.
-//  This class controls the login screen of the BabySphere application.
+//
 //
 
 import UIKit
